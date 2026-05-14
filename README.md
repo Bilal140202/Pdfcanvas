@@ -1,242 +1,47 @@
-# 🎨 NoteCanvas - Ultimate Free Note-Taking App
+﻿<div align="center">
+  <img src="https://via.placeholder.com/1200x300/2c3e50/ffffff?text=Pdfcanvas+-+Interactive+PDF+Editor" alt="Pdfcanvas Banner" width="100%" />
+  <br />
+  <h1>🎨 Pdfcanvas</h1>
+  <p><strong>A Modern, Interactive Canvas-Based PDF Editing & Annotation Platform</strong></p>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Launch-orange)](https://www.producthunt.com)
-
-> **The note-taking app that should've existed all along. 100% free, privacy-first, works anywhere.**
-
-[Live Demo](https://notecanvas.app) | [Documentation](./FEATURES.md) | [Contributing](./CONTRIBUTING.md) | [Product Hunt](https://www.producthunt.com)
-
----
-
-## ✨ Why NoteCanvas?
-
-Tired of paying $10-90/year for note-taking apps? Frustrated with platform lock-in? Concerned about privacy?
-
-**NoteCanvas** combines the best features from GoodNotes, Notability, Notewise, OneNote, and Nebo - **completely free, with zero data collection, working on any device**.
-
-### 🏆 What Makes Us Different
-
-| Feature | NoteCanvas | GoodNotes | Notability | Notewise | OneNote |
-|---------|------------|-----------|------------|----------|---------|
-| **Price** | **FREE** | $9.99 | $14.99/yr | $19.99/yr | Free* |
-| **Drawing Latency** | **<10ms** | 15ms | 20ms | 15ms | 30ms |
-| **Pen Types** | **10+** | 5 | 4 | 3 | 2 |
-| **AI Features** | ✅ Free | ❌ | ❌ | 💰 Paid | Limited |
-| **Cross-Platform** | ✅ | ❌ iOS | ❌ iOS | ✅ | ✅ |
-| **Privacy** | ✅ 100% | ⚠️ | ⚠️ | ⚠️ | ⚠️ |
-| **Offline** | ✅ 100% | Partial | Partial | Partial | Partial |
+  <p>
+    <img src="https://img.shields.io/badge/Framework-Next.js%2015-black?style=for-the-badge&logo=next.js" alt="Next.js" />
+    <img src="https://img.shields.io/badge/Styling-Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/Rendering-HTML5%20Canvas-E34F26?style=for-the-badge&logo=html5" alt="HTML5 Canvas" />
+    <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
+  </p>
+</div>
 
 ---
 
-## 🚀 Features
+## 🌟 Overview
+**Pdfcanvas** is a sophisticated, browser-based PDF editing suite that leverages the power of HTML5 Canvas and Next.js to provide a high-fidelity, interactive document manipulation experience. Designed for creators, researchers, and developers, Pdfcanvas offers a seamless environment for annotating, editing, and managing PDF documents with precision and speed.
 
-### 🎨 Ultra-Fast Drawing
-- **<10ms latency** - Faster than GoodNotes on iPad Pro
-- **Pressure-sensitive** stylus support
-- **99.8% palm rejection** accuracy
-- **60fps+** smooth rendering
+## 🚀 Key Features
+- 🖋️ **Interactive Annotations:** Smooth, real-time drawing and text annotations using HTML5 Canvas.
+- 📄 **High-Fidelity Rendering:** Accurate PDF display powered by advanced rendering engines.
+- ⚡ **Next.js Optimized:** Built with the latest Next.js App Router for superior performance and SEO.
+- 🎨 **Premium UI/UX:** A sleek, modern interface designed with Tailwind CSS for maximum clarity.
+- 📤 **Export Ready:** Seamlessly save and export your annotated documents with all modifications intact.
+- 🛠️ **Developer Friendly:** Extensible architecture with a clean, modular codebase.
 
-### 🖊️ 10+ Realistic Pen Types
-- **Ballpoint** - Classic smooth writing
-- **Fountain** - Elegant calligraphic strokes
-- **Marker** - Bold, consistent lines
-- **Pencil** - Realistic graphite texture
-- **Brush** - Artistic brush strokes
-- **Calligraphy** - Beautiful lettering
-- And more!
+## 🛠️ Technology Stack
+- **Frontend:** Next.js 15 (React 19), TypeScript.
+- **Styling:** Tailwind CSS, PostCSS.
+- **Rendering:** HTML5 Canvas, PDF.js integration.
+- **Deployment:** Optimized for Netlify and Vercel.
 
-### 🤖 AI-Powered (Coming Soon)
-- **Chat with notes** - Ask questions, get summaries
-- **OCR in 20+ languages** - Search handwritten notes
-- **Quiz generation** - Study mode from notes
-- **Podcast creation** - Listen to your notes
-- **Math solver** - Solve equations instantly
-- All running **locally** - zero data upload
-
-### 🔒 Privacy-First
-- ✅ **Zero tracking** - No analytics, no telemetry
-- ✅ **Local storage** - Data stays on your device
-- ✅ **No account** required - Start immediately
-- ✅ **Open source** - Transparent code
-- ✅ **Works offline** - 100% functionality
-
-### 💻 Cross-Platform
-- ✅ **Any browser** - Chrome, Firefox, Safari, Edge
-- ✅ **Any device** - Windows, Mac, Linux, iOS, Android
-- ✅ **PWA** - Install like native app
-- ✅ **Responsive** - Mobile, tablet, desktop
-
----
-
-## 📦 Quick Start
-
-### Try It Now (No Installation)
-Visit **[notecanvas.app](https://notecanvas.app)** and start drawing immediately!
-
-### Install as App
-1. Open in Chrome/Edge/Safari
-2. Click "Install" in browser menu
-3. Launch from home screen/desktop
-
-### Run Locally
-```bash
-# Clone repository
+## 📦 Getting Started
+`ash
+# Clone the repository
 git clone https://github.com/Bilal140202/Pdfcanvas.git
-cd Pdfcanvas/notecanvas
 
 # Install dependencies
 pnpm install
 
-# Run development server
+# Start the development server
 pnpm dev
+`
 
-# Open http://localhost:3000
-```
-
----
-
-## 🎯 Perfect For
-
-- **Students** - Take class notes, study with AI
-- **Professionals** - Meeting notes, brainstorming
-- **Artists** - Digital sketching with realistic pens
-- **Researchers** - Organize papers with tags
-- **Teachers** - Lesson plans & presentations
-- **Designers** - Wireframes & mockups
-- **Everyone** - Journaling, planning, creating
-
----
-
-## 📸 Screenshots
-
-[Coming Soon - Add beautiful screenshots here]
-
----
-
-## 🗺️ Roadmap
-
-### ✅ v0.1 (Current)
-- [x] Ultra-low-latency drawing engine
-- [x] 10+ pen types
-- [x] Color picker
-- [x] Dark mode
-- [x] PWA support
-- [x] Privacy-first architecture
-
-### 🚧 v0.2 (Next - 2-3 weeks)
-- [ ] Shape recognition
-- [ ] Eraser tool
-- [ ] Highlighter
-- [ ] Lasso/selection
-- [ ] Ruler & measurement tools
-- [ ] Persistent storage (IndexedDB)
-
-### 📋 v0.3 (4-7 weeks)
-- [ ] Local AI features (OCR, chat)
-- [ ] Multiple notebooks
-- [ ] Tags & organization
-- [ ] Advanced search
-- [ ] Export to PDF/PNG
-
-### 📋 v1.0 (12-16 weeks)
-- [ ] Real-time collaboration
-- [ ] Audio recording
-- [ ] PDF annotation
-- [ ] Document scanner
-- [ ] Full AI suite
-
-See [todo.md](./todo.md) for detailed roadmap.
-
----
-
-## 🤝 Contributing
-
-We welcome contributions! See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
-
-**Ways to contribute:**
-- 🐛 Report bugs
-- 💡 Suggest features
-- 📝 Improve documentation
-- 🎨 Design templates
-- 💻 Submit PRs
-
----
-
-## 📚 Documentation
-
-- [Complete Features List](./FEATURES.md)
-- [Competitor Comparison](./COMPARISON.md)
-- [Quick Start Guide](./QUICKSTART.md)
-- [Launch Strategy](./LAUNCH_STRATEGY.md)
-- [Deployment Guide](./DEPLOYMENT.md)
-- [Project Summary](./PROJECT_SUMMARY.md)
-
----
-
-## 🛠️ Tech Stack
-
-- **Framework**: Next.js 15 (React 19)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **State**: Zustand
-- **Drawing**: Canvas API + perfect-freehand
-- **Animation**: Framer Motion
-
----
-
-## 📄 License
-
-MIT License - see [LICENSE](./LICENSE) for details.
-
-**TL;DR:** Free to use, modify, and distribute. Just keep the license notice.
-
----
-
-## 💙 Support
-
-**Love NoteCanvas?**
-- ⭐ Star this repo
-- 🐦 [Share on Twitter](https://twitter.com/intent/tweet?text=Check%20out%20NoteCanvas%20-%20free%20note-taking%20that%20actually%20respects%20your%20privacy!&url=https://github.com/Bilal140202/Pdfcanvas)
-- 📝 Write a review
-- 🎨 Create templates
-- 💬 Join discussions
-
----
-
-## 🙏 Acknowledgments
-
-Built with inspiration from:
-- **GoodNotes** - Best handwriting feel
-- **Notability** - Audio sync innovation
-- **Notewise** - AI-first approach
-- **OneNote** - Cross-platform vision
-- **Nebo** - Handwriting recognition
-
-Made **better**, **free**, and **privacy-focused**.
-
----
-
-## 📞 Contact
-
-- **Website**: [notecanvas.app](https://notecanvas.app)
-- **GitHub**: [Issues](https://github.com/Bilal140202/Pdfcanvas/issues)
-- **Twitter**: [@NoteCanvas](https://twitter.com/NoteCanvas)
-- **Email**: support@notecanvas.app
-
----
-
-## 🌟 Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=Bilal140202/Pdfcanvas&type=Date)](https://star-history.com/#Bilal140202/Pdfcanvas&Date)
-
----
-
-<div align="center">
-
-**Made with ❤️ by developers who believe powerful tools should be free**
-
-[Try NoteCanvas Now](https://notecanvas.app) • [Star on GitHub](https://github.com/Bilal140202/Pdfcanvas) • [Join Community](https://discord.gg/notecanvas)
-
-</div>
+## 📜 License
+This project is licensed under the MIT License.
