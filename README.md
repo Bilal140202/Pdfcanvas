@@ -1,47 +1,25 @@
-﻿<div align="center">
-  <img src="https://via.placeholder.com/1200x300/2c3e50/ffffff?text=Pdfcanvas+-+Interactive+PDF+Editor" alt="Pdfcanvas Banner" width="100%" />
-  <br />
-  <h1>🎨 Pdfcanvas</h1>
-  <p><strong>A Modern, Interactive Canvas-Based PDF Editing & Annotation Platform</strong></p>
+# Pdfcanvas
 
-  <p>
-    <img src="https://img.shields.io/badge/Framework-Next.js%2015-black?style=for-the-badge&logo=next.js" alt="Next.js" />
-    <img src="https://img.shields.io/badge/Styling-Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css" alt="Tailwind CSS" />
-    <img src="https://img.shields.io/badge/Rendering-HTML5%20Canvas-E34F26?style=for-the-badge&logo=html5" alt="HTML5 Canvas" />
-    <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
-  </p>
-</div>
+A Next.js canvas app. One page, a drawing surface, a Zustand store for canvas state, and a small drawing library under `src/lib/drawing`.
 
----
+The package name is `notecanvas`. Despite the repository name, what is implemented is a canvas: there is a single page (`src/app/page.tsx`) and no PDF parsing or rendering code in it.
 
-## 🌟 Overview
-**Pdfcanvas** is a sophisticated, browser-based PDF editing suite that leverages the power of HTML5 Canvas and Next.js to provide a high-fidelity, interactive document manipulation experience. Designed for creators, researchers, and developers, Pdfcanvas offers a seamless environment for annotating, editing, and managing PDF documents with precision and speed.
+## Run it
 
-## 🚀 Key Features
-- 🖋️ **Interactive Annotations:** Smooth, real-time drawing and text annotations using HTML5 Canvas.
-- 📄 **High-Fidelity Rendering:** Accurate PDF display powered by advanced rendering engines.
-- ⚡ **Next.js Optimized:** Built with the latest Next.js App Router for superior performance and SEO.
-- 🎨 **Premium UI/UX:** A sleek, modern interface designed with Tailwind CSS for maximum clarity.
-- 📤 **Export Ready:** Seamlessly save and export your annotated documents with all modifications intact.
-- 🛠️ **Developer Friendly:** Extensible architecture with a clean, modular codebase.
+```bash
+npm install
+npm run dev
+```
 
-## 🛠️ Technology Stack
-- **Frontend:** Next.js 15 (React 19), TypeScript.
-- **Styling:** Tailwind CSS, PostCSS.
-- **Rendering:** HTML5 Canvas, PDF.js integration.
-- **Deployment:** Optimized for Netlify and Vercel.
+Static export is configured in `next.config.ts`, and `netlify.toml` is there for deploys.
 
-## 📦 Getting Started
-`ash
-# Clone the repository
-git clone https://github.com/Bilal140202/Pdfcanvas.git
+## The documents in the root
 
-# Install dependencies
-pnpm install
+`FEATURES.md`, `COMPARISON.md`, `DEPLOYMENT.md`, `LAUNCH_STRATEGY.md`, `PRODUCT_HUNT.md`, `PROJECT_SUMMARY.md`, `GIT_PUSH_GUIDE.md`, `CONTRIBUTING.md`, `CONTRIBUTORS.md` and `.ai_build_plan.md` were written for a much larger planned product than the code that exists. Read them as a plan, not as a description.
 
-# Start the development server
-pnpm dev
-`
+## What it does not do
 
-## 📜 License
-This project is licensed under the MIT License.
+- No PDF import, annotation or export.
+- No accounts, no persistence beyond the page session.
+- No tests.
+- Prototype from May 2026. [Pdfeditor](https://github.com/Bilal140202/Pdfeditor) is the static PWA version of the same idea.
